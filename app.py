@@ -20,8 +20,5 @@ def contact():
     return render_template('contact.html')
 
 if __name__ == '__main__':
-    # Development mode (with auto-reload)
-    app.run(debug=True)
-else:
-    # Production mode (for Render)
-    serve(app, host="0.0.0.0", port=8000)
+    # FORCE WAITRESS (even locally for testing)
+    serve(app, host='0.0.0.0')  # Different port than Flask's default 5000

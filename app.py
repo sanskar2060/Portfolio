@@ -1,4 +1,5 @@
 from flask import Flask, render_template
+from waitress import serve
 
 app = Flask(__name__)
 
@@ -19,4 +20,8 @@ def contact():
     return render_template('contact.html')
 
 if __name__ == '__main__':
+    # Development mode (with auto-reload)
     app.run(debug=True)
+else:
+    # Production mode (for Render)
+    serve(app, host="0.0.0.0", port=8000)

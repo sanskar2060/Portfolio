@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}My Projects{% endblock %}
+
+{% block content %}
+<section class="py-12">
+    <div class="max-w-6xl mx-auto px-4">
+        <h1 class="text-3xl font-bold text-gray-800 mb-8">My Projects</h1>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Project 1 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <img src="https://imgs.search.brave.com/_YlwS5OX34-zF8Pb1c7remuBJY9_JNpgf_zwhWZjS_M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Vla2xvZ28u/Y29tL2xvZ28tcG5n/LzAvMi9hbHVtbmkt/YXNzb2NpYXRpb24t/bG9nby1wbmdfc2Vl/a2xvZ28tNzUxMS5w/bmc" alt="Project 1" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Project Title 1</h3>
+                    <p class="text-gray-600 mb-4">Brief description of the project and technologies used.</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-gray-200 text-gray-800 text-xs px-2 py-1 rounded">Flask</span>
+                        <span class="bg-gray-200 text-gray-800 text-xs px-2 py-1 rounded">Tailwind CSS</span>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://github.com/sanskar2060/ReUnify" class="text-green-500 hover:text-green-600 font-medium">View Project →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Add more projects as needed -->
+        </div>
+    </div>
+</section>
+{% endblock %}
